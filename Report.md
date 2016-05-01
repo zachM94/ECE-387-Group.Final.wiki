@@ -10,7 +10,7 @@ The motivation for this project is to provide a way to transmit video data wirel
 * ?x Resistor*
 * SD card reader module
 * SD card
-*Procedure** -
+**Procedure** -
 To simplify this project we started with picture data. The SD card on the transmitter is load with a BMP picture file 
 
 
