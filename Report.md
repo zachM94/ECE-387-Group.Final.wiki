@@ -11,7 +11,7 @@ The motivation for this project is to provide a way to transmit video data wirel
 * SD card reader module
 * SD card
 *Procedure** -
-To simplify this project we started with picture data.
+To simplify this project we started with picture data. The SD card on the transmitter is load with a BMP picture file 
 
 
 **Background**-
