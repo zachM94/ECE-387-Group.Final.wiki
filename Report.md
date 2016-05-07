@@ -14,34 +14,33 @@ The motivation for this project is to provide a way to transmit video data wirel
 
 Total Costs: ~$86.44  
 # Procedure
-LCD Screen
-* LED_A -> 5v
-* VCC -> 5v
-* RD -> 3.3v
-* GND -> GND
-* DB0-DB7 -> D37-D30
-* DB8-DB15 -> D22-D29
-* RS -> D38
-* WR -> D39
-* CS -> D40
-* REST -> D41
-The rest are unconnected
-
-RF24 Transceiver
-For the Arduino MEGA the pins go into the following I/O: 
+RF24 Transceiver 
+Arduino MEGA pin assignment:
 CE -> D7
 CSN -> D8
-SCK -> D52 
-MOSI -> D51 
-MISO -> D50 
+SCK -> Header
+MOSI -> Header
+MISO -> Header
 IRQ -> Unconnected 
-Arduino UNO pin assignment: 
-CE -> D7
-CSN -> D8
-SCK -> D13
-MOSI -> D11
-MISO -> D12 
+Arduino UNO pin assignment:
+CE -> D8
+CSN -> D9
+SCK -> Header
+MOSI -> Header
+MISO -> Header
 IRQ -> Unconnected
+
+SD Card Module
+GND -> GND
+3.3V -> 3.3V
+5V -> 5V
+CS -> D10
+MOSI -> D11
+SCK -> D13
+MISO ->D12
+GND -> GND
+
+
 # Background
 
 
