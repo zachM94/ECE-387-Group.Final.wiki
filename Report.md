@@ -44,8 +44,7 @@ GND -> GND
 
 
 # Background
-
-
+BMP files are organized into at least three sections. 
 
 # Code Explanation
 
