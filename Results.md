@@ -1,3 +1,0 @@
-Overall, our final product does not reflect exactly what we proposed. Originally we intended to make a video driver, but due to the constraint of a slow clock speed on Arduino boards, we moved to still pictures instead of video. The system can display up to six images stored on an SD card, and they may be selected using the six push buttons. The system can easily be modified to display more images either by increasing the amount of buttons, or making next and previous image buttons.  
-
-The SD card reader can read any size SD card, which must be formatted in FAT32. The system can display .bmp files, which take about 51 seconds each to render. The effective distance between wireless transceivers is about 40 feet in clear conditions. 
