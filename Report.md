@@ -18,16 +18,16 @@ RF24 Transceiver
 Arduino MEGA pin assignment:
 CE -> D7   
 CSN -> D8   
-SCK -> Header  
-MOSI -> Header  
-MISO -> Header  
+SCK -> ICSP  
+MOSI -> ICSP  
+MISO -> ICSP  
 IRQ -> Unconnected   
 Arduino UNO pin assignment:
 CE -> D8  
 CSN -> D9   
-SCK -> Header   
-MOSI -> Header   
-MISO -> Header  
+SCK -> ICSP   
+MOSI -> ICSP   
+MISO -> ICSP  
 IRQ -> Unconnected  
 
 SD Card Module
