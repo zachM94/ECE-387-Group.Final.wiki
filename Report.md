@@ -16,29 +16,29 @@ Total Costs: ~$86.44
 # Procedure
 RF24 Transceiver 
 Arduino MEGA pin assignment:
-CE -> D7
-CSN -> D8
-SCK -> Header
-MOSI -> Header
-MISO -> Header
-IRQ -> Unconnected 
+CE -> D7   
+CSN -> D8   
+SCK -> Header  
+MOSI -> Header  
+MISO -> Header  
+IRQ -> Unconnected   
 Arduino UNO pin assignment:
-CE -> D8
-CSN -> D9
-SCK -> Header
-MOSI -> Header
-MISO -> Header
-IRQ -> Unconnected
+CE -> D8  
+CSN -> D9   
+SCK -> Header   
+MOSI -> Header   
+MISO -> Header  
+IRQ -> Unconnected  
 
 SD Card Module
-GND -> GND
-3.3V -> 3.3V
-5V -> 5V
-CS -> D10
-MOSI -> D11
-SCK -> D13
-MISO ->D12
-GND -> GND
+GND -> GND  
+3.3V -> 3.3V  
+5V -> 5V  
+CS -> D10  
+MOSI -> D11  
+SCK -> D13  
+MISO ->D12  
+GND -> GND   
 
 
 # Background
