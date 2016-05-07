@@ -32,7 +32,7 @@ IRQ -> Unconnected
 
 Insert ISCP Pic
 
-SD Card Module
+SD Card Module  
 GND -> GND  
 3.3V -> 3.3V  
 5V -> 5V  
