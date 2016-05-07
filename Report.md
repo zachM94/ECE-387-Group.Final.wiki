@@ -29,7 +29,7 @@ SCK -> ICSP
 MOSI -> ICSP   
 MISO -> ICSP  
 IRQ -> Unconnected  
-
+Insert <ISCP Pic>
 SD Card Module
 GND -> GND  
 3.3V -> 3.3V  
