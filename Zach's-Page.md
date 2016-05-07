@@ -1,0 +1,6 @@
+# MY CONTRIBUTION
+For this project, my main job was figuring out the algorithm for drawing the pictures to the TFT display. Originally I thought it wise to save the pixel data into an array and then pull data from that array to draw to the screen. This, however, did not work because our screen is 320 by 240 pixels, meaning we would have to store data for 76800 pixels in one array. This did not work because the memory on the Arduino mega was much to small to store an array of this size. Due to this, I had to figure out a new solution for printing the pictures.  
+
+What I did was made the pixels print instantly as they were transmitted to the receiving end. After each pixel was printed, I shifted the pixel position in preparation for the next pixel to be printed. By doing this, the picture was printed one pixel at a time. This method was time consuming and initially took one minute and 15 seconds to print the entire photo. By optimizing the code we were able to get the print time down to about 50 seconds per photo.
+
+The other contribution I made to this project was designing the button press algorithm, so that a single, different picture would print for each button. This allowed us to demonstrate the capabilities of our system by printing multiple pictures onto the TFT display.
