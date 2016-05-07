@@ -1,5 +1,5 @@
 **Introduction**-
-The motivation for this project is to provide a way to transmit video data wirelessly with a embedded system. For this project, two micro-controllers(uC) are used; one as the transmitter and the other as a receiver. Both of these uC are interfaced with RF24 transceivers. The transmitter holds the video data in SD card attached via SD card reader module. The receiver will display the video through the touch screen module.
+The motivation for this project is to provide a way to transmit video data wirelessly with a embedded system. For this project, two micro-controllers(uC) are used; one as the transmitter and the other as a receiver. Both of these uC are interfaced with RF24 transceivers. The transmitter holds the video data in SD card attached via SD card reader module. The receiver will display the video through the touch screen module. However, due to hardware constraints, such as Arduino clock speed, we change from sending video data to picture data.
 
 **Equipment**-
 * 2x Micro-controller (Arduino Uno and Mega)
@@ -12,8 +12,6 @@ The motivation for this project is to provide a way to transmit video data wirel
 * SD card
 
 **Procedure** -
-To simplify this project we started with picture data. The SD card on the transmitter is load with a BMP picture file 
-
 
 **Background**-
 
