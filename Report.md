@@ -13,7 +13,34 @@ The motivation for this project is to provide a way to transmit video data wirel
 * SD card
 
 **Procedure** -
+LCD Screen
+* LED_A -> 5v
+* VCC -> 5v
+* RD -> 3.3v
+* GND -> GND
+* DB0-DB7 -> D37-D30
+* DB8-DB15 -> D22-D29
+* RS -> D38
+* WR -> D39
+* CS -> D40
+* REST -> D41
+The rest are unconnected
 
+RF24 Transceiver
+For the Arduino MEGA the pins go into the following I/O: 
+CE -> D7
+CSN -> D8
+SCK -> D52 
+MOSI -> D51 
+MISO -> D50 
+IRQ -> Unconnected 
+Arduino UNO pin assignment: 
+CE -> D7
+CSN -> D8
+SCK -> D13
+MOSI -> D11
+MISO -> D12 
+IRQ -> Unconnected
 **Background**-
 
 
