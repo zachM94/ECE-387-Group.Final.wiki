@@ -53,3 +53,4 @@ Overall, our final product does not reflect exactly what we proposed. Originally
 
 The SD card reader can read any size SD card, which must be formatted in FAT32. The system can display .bmp files, which take about 51 seconds each to render. The effective distance between wireless transceivers is about 40 feet in clear conditions.
 # Resources
+[BMP Info](https://en.wikipedia.org/wiki/BMP_file_format)
