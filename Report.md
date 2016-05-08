@@ -14,15 +14,17 @@ The motivation for this project is to provide a way to transmit video data wirel
 
 Total Costs: ~$86.44  
 # Procedure
-RF24 Transceiver 
-Arduino MEGA pin assignment:  
+**RF24 Transceiver Pin Assignments:**
+
+**Arduino MEGA:**  
 CE -> D7   
 CSN -> D8   
 SCK -> ICSP  
 MOSI -> ICSP  
 MISO -> ICSP  
 IRQ -> Unconnected   
-Arduino UNO pin assignment:  
+
+**Arduino UNO:**  
 CE -> D8  
 CSN -> D9   
 SCK -> ICSP   
@@ -42,6 +44,35 @@ SCK -> D13
 MISO ->D12  
 GND -> GND   
 
+Receiver Diagram (Without TFT Display):
+![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Group receiver_bb.jpg)  
+Due to the TFT display, presenting a diagram with all those wires would look very chaotic. Due to this, it is a better option to follow this pin setup:
+
+LED_A - 5v  
+VCC - 5v  
+RD - 3.3v  
+GND - GND  
+DB0-DB7 - D37-D30  
+DB8-DB15 - D22-D29  
+RS - D38  
+WR - D39  
+CS - D40  
+REST - D41  
+
+Then if you want to implement the SD card readed on the display:
+
+SD_CS - D53  
+SD_DIN - D51  
+SD_CLK - D52  
+SD_D0 - D50  
+
+
+
+  
+![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Receiver.jpg)  
+![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Transmitter.jpg)  
+ 
+
 
 # Background
 BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array. The bitmap filer header provides general information about the image file, such as size and address location of pixel array. This section is typically 14 bytes long. The DIB header shares a similar purpose with the bitmap file header except in more detail. The first four bytes defines the size of the header
@@ -49,7 +80,14 @@ BMP files are organized into at least three sections; bitmap file header, DIB he
 # Code Explanation
 
 # Results
-Overall, our final product does not reflect exactly what we proposed. Originally we intended to make a video driver, but due to the constraint of a slow clock speed on Arduino boards, we moved to still pictures instead of video. The system can display up to six images stored on an SD card, and they may be selected using the six push buttons. The system can easily be modified to display more images either by increasing the amount of buttons, or making next and previous image buttons.
+
+Picture of the Final Working Product:
+![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Completed Project.jpg)
+
+Overall, our final product does not reflect exactly what we proposed. Originally we intended to make a video driver, but due to the constraint of a slow clock speed on Arduino boards, we moved to still pictures instead of video. The system can display up to four images stored on an SD card, and they may be selected using the four push buttons. Two more buttons were wired up to allow for two more pictures to be printed if one would wish to do so. The system can easily be modified to display more images either by increasing the amount of buttons, or making next and previous image buttons.
+
+These are the Four pictures Printed to the TFT Display:
+![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/pictures.jpg) 
 
 The SD card reader can read any size SD card, which must be formatted in FAT32. The system can display .bmp files, which take about 51 seconds each to render. The effective distance between wireless transceivers is about 40 feet in clear conditions.
 # Resources
