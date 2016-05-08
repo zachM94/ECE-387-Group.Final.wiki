@@ -19,20 +19,20 @@ Total Costs: ~$86.44
 **Arduino MEGA:**  
 CE -> D7   
 CSN -> D8   
-SCK -> ICSP 3 
-MOSI -> ICSP 4 
-MISO -> ICSP 1 
+SCK -> ICSP 3  
+MOSI -> ICSP 4   
+MISO -> ICSP 1   
+IRQ -> Unconnected     
+
+**Arduino UNO:**    
+CE -> D8   
+CSN -> D9    
+SCK -> ICSP 3    
+MOSI -> ICSP 4   
+MISO -> ICSP 1  
 IRQ -> Unconnected   
 
-**Arduino UNO:**  
-CE -> D8  
-CSN -> D9   
-SCK -> ICSP 3   
-MOSI -> ICSP 4  
-MISO -> ICSP 1 
-IRQ -> Unconnected  
-
-[[ICSP_header.png]]
+[[ICSP_header.png]]  
 
 SD Card Module  
 GND -> GND  
