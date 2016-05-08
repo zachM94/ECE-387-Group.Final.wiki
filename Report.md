@@ -45,7 +45,7 @@ MISO ->D12
 GND -> GND   
 
 Receiver Diagram (Without TFT Display):
-![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Group receiver_bb.jpg)  
+![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Group receiver_bb1.jpg)  
 Due to the TFT display, presenting a diagram with all those wires would look very chaotic. Due to this, it is a better option to follow this pin setup:
 
 LED_A - 5v  
