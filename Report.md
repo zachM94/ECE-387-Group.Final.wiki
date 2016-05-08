@@ -11,7 +11,11 @@
 The motivation for this project is to provide a way to transmit video data wirelessly with a embedded system. The goal is to eliminate the need for a VGA cord which is chunky, and takes up a nice amount of space. So on a smaller scale, we wanted to display video, and images on a LCD screen the way a VGA cord would for a monitor. To do this, two micro-controllers (uC) are used. One end acting as the transmitter, and the other as a receiver. Both of these uC are interfaced with RF24 transceivers, that send values from one to the other. The transmitter holds the video data from SD card attached via SD card reader module, and the receiver will display the video through the LCD touch screen module. Though our original goal was to display video on the LCD; due to hardware constraints (ex. Arduino clock speed) we had to switch from sending video data, to picture data.
 
 # Background
-BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array. The bitmap filer header provides general information about the image file, such as size and address location of pixel array. This section is typically 14 bytes long. The DIB header shares a similar purpose with the bitmap file header except in more detail. The first four bytes defines the size of the header
+BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array. The bitmap filer header provides general information about the image file, such as size and address location of pixel array. This section is typically 14 bytes long. Listed below is all the information contained in the bitmap filer header. 
+[Bitmap_file_header]
+[1] 
+ The DIB header shares a similar purpose with the bitmap file header except in more detail. Listed below is all the information contained in the DIB header.    
+[DIB_header]  
 
 # Equipment
 * 1x [Arduino Uno](http://www.amazon.com/IEIK-Board-ATmega328P-Cable-Arduino/dp/B00P2FX9WY/ref=sr_1_5?s=electronics&ie=UTF8&qid=1462658554&sr=1-5&keywords=arduino+uno) - $9.99  
@@ -265,4 +269,4 @@ These are the Four pictures Printed to the TFT Display:
 
 The SD card reader can read any size SD card, which must be formatted in FAT32. The system can display .bmp files, which take about 51 seconds each to render. The effective distance between wireless transceivers is about 40 feet in clear conditions.
 # Resources
-[BMP Info](https://en.wikipedia.org/wiki/BMP_file_format)
+[1] [BMP Info](https://en.wikipedia.org/wiki/BMP_file_format)
