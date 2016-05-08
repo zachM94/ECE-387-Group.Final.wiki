@@ -79,7 +79,7 @@ BMP files are organized into at least three sections; bitmap file header, DIB he
 
 # Code Explanation
 
-Button Press Algorithm:
+**Button Press Algorithm:**
 
     void loop() {
     
@@ -161,7 +161,7 @@ Button Press Algorithm:
 
 When designing the button press algorithm, we knew we would have to find a way to send a signal to the receiving end to tell the microcontroller that a button has been pressed and it is time to print. We did this by creating a RGB.state function and adding it to the struct of RGB values. How this works is when a button is pressed, the RGB.state is set to one and sent to the receiving end. At the end of the picture printing process, the RGB state is set back to 0 and the TFT display keeps the picture displayed on the screen until a new button is pressed. This method works very well and gives the ability to print multiple photos to the screen.
 
-Picture Decomposing Algorithm:
+**Picture Decomposing Algorithm:**
 
     void readPic(String picName){
   
@@ -202,7 +202,7 @@ Picture Decomposing Algorithm:
 
 WILSON EXPLAINS THIS
 
-Final Algorithm to Print to Screen:
+**Print to Screen Algorithm:**
 
     void loop() {     
         if ( radio.available()){
