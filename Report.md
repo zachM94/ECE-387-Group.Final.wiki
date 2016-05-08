@@ -79,6 +79,46 @@ BMP files are organized into at least three sections; bitmap file header, DIB he
 
 # Code Explanation
 
+Final Algorithm to Print to Screen:
+
+    void loop() {     
+        if ( radio.available()){
+                              
+          while (radio.available()) {                    
+            if(RGB.state == 0 && RGB.R == 0 && RGB.G == 0 && RGB.B == 0){
+              radio.read( &RGB, sizeof(RGB));  
+              myGLCD.fillScr(0, 0, 0);
+              x = 0;
+              y = 0;
+         
+            }
+            else{
+            radio.read( &RGB, sizeof(RGB));  
+            onetotone = 1;
+            }
+          }
+      
+          if (x == 320){
+            y++;
+            x = 0;
+          }
+      
+          myGLCD.setColor(RGB.R, RGB.G, RGB.B);
+          myGLCD.drawPixel(x, y);
+      
+          if (y > 240){
+            y = 0;
+            x = 0;
+            RGB.state = 0;
+          }
+          if (onetotone == 1){
+            x++;
+          }
+          onetotone = 0;
+       }
+     
+    
+    }
 # Results
 
 Picture of the Final Working Product:
