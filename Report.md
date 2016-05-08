@@ -32,7 +32,7 @@ MOSI -> ICSP
 MISO -> ICSP  
 IRQ -> Unconnected  
 
-Insert ISCP Pic
+[[images/ICSP_header.png]]
 
 SD Card Module  
 GND -> GND  
