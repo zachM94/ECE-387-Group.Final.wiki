@@ -44,7 +44,7 @@ GND -> GND
 
 
 # Background
-BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array.
+BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array. The bitmap filer header provides general information about the image file, such as size and address location of pixel array. This section is typically 14 bytes long. The DIB header shares a similar purpose with the bitmap file header except in more detail. The first four bytes defines the size of the header
 
 # Code Explanation
 
