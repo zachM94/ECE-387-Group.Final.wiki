@@ -12,10 +12,10 @@ The motivation for this project is to provide a way to transmit video data wirel
 
 # Background
 BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array. The bitmap filer header provides general information about the image file, such as size and address location of pixel array. This section is typically 14 bytes long. Listed below is all the information contained in the bitmap filer header. 
-[Bitmap_file_header]
-[1] 
- The DIB header shares a similar purpose with the bitmap file header except in more detail. Listed below is all the information contained in the DIB header.    
-[DIB_header]  
+[[Bitmap_file_header]]   
+[1]  
+ The DIB header shares a similar purpose with the bitmap file header except in more detail. Listed below is all the information contained in the DIB header.     
+[[DIB_header]]  
 
 # Equipment
 * 1x [Arduino Uno](http://www.amazon.com/IEIK-Board-ATmega328P-Cable-Arduino/dp/B00P2FX9WY/ref=sr_1_5?s=electronics&ie=UTF8&qid=1462658554&sr=1-5&keywords=arduino+uno) - $9.99  
