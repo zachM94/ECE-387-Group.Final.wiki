@@ -119,6 +119,9 @@ Final Algorithm to Print to Screen:
      
     
     }
+
+There were a lot of problems that arose during the creating of the print screen algorithm. Initially we thought to send the data for the transmitting SD card and save the data to the Receiving SD card. This idea was quickly thrown out when we realized how slow the printing process would be. If the TFT display on the receiving end had to read every pixel value from an SD card before printing to the screen, then the time required to print would take too long, so we decided to try and not use the SD card attached to the TFT display. We then tried to Transmit the picture data over and save the RGB values within an array. This, however, was an impossible task when using an Arduino Mega because it has a very small amount of memory. The TFT display is 320x240 pixels, meaning that the array would have to hold data for 76800 pixels. This array was simply to big and took up to much memory on the Arduino. Therefore, we designed an algorithm to print the picture in live time by printing each pixel instantly as it was transmitted over. What this means is, after reading the RGB value from the picture on the transmitting end and sending it over, we instantly displayed that single pixel on the screen. After each pixel was printed, we updated our x and y coordinates in preparation for the next pixel. This method was very time consuming. The initial time to print the photo to the screen turned out to be about one minute and 15 seconds, but by optimizing the code we were able to get this time down to about 50 seconds. The reason we had to go with this method for the final version of the code was because it was the only way we found to print a full screen image using an Arduino Mega.
+
 # Results
 
 Picture of the Final Working Product:
