@@ -1,7 +1,7 @@
 1. [Introduction](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#introduction)
-2. [Equipment](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#equipment)
-3. [Procedure](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#procedure)
-4. [Background](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#background)
+2. [Background](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#background)
+3. [Equipment](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#equipment)
+4. [Procedure](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#procedure)
 5. [Code Explanation](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#code-explanation)
 6. [Results](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#results)
 7. [Resources](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#resources)
@@ -9,6 +9,9 @@
 
 # Introduction  
 The motivation for this project is to provide a way to transmit video data wirelessly with a embedded system. The goal is to eliminate the need for a VGA cord which is chunky, and takes up a nice amount of space. So on a smaller scale, we wanted to display video, and images on a LCD screen the way a VGA cord would for a monitor. To do this, two micro-controllers (uC) are used. One end acting as the transmitter, and the other as a receiver. Both of these uC are interfaced with RF24 transceivers, that send values from one to the other. The transmitter holds the video data from SD card attached via SD card reader module, and the receiver will display the video through the LCD touch screen module. Though our original goal was to display video on the LCD; due to hardware constraints (ex. Arduino clock speed) we had to switch from sending video data, to picture data.
+
+# Background
+BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array. The bitmap filer header provides general information about the image file, such as size and address location of pixel array. This section is typically 14 bytes long. The DIB header shares a similar purpose with the bitmap file header except in more detail. The first four bytes defines the size of the header
 
 # Equipment
 * 1x [Arduino Uno](http://www.amazon.com/IEIK-Board-ATmega328P-Cable-Arduino/dp/B00P2FX9WY/ref=sr_1_5?s=electronics&ie=UTF8&qid=1462658554&sr=1-5&keywords=arduino+uno) - $9.99  
@@ -81,10 +84,6 @@ SD_D0 -> D50
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Receiver.jpg)  
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Transmitter.jpg)  
  
-
-
-# Background
-BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array. The bitmap filer header provides general information about the image file, such as size and address location of pixel array. This section is typically 14 bytes long. The DIB header shares a similar purpose with the bitmap file header except in more detail. The first four bytes defines the size of the header
 
 # Code Explanation
 
