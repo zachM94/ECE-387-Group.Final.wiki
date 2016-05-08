@@ -79,6 +79,129 @@ BMP files are organized into at least three sections; bitmap file header, DIB he
 
 # Code Explanation
 
+Button Press Algorithm:
+
+    void loop() {
+    
+      buttonState7 = digitalRead(buttonPin7);
+      buttonState6 = digitalRead(buttonPin6);
+      buttonState5 = digitalRead(buttonPin5);
+      buttonState4 = digitalRead(buttonPin4); 
+      buttonState3 = digitalRead(buttonPin3);
+      buttonState2 = digitalRead(buttonPin2);
+    
+      //*********Print Picture 1*********
+      if (buttonState7 == LOW){
+        pressed7 = 1;
+      }
+      else if (buttonState7 == HIGH){
+        if (pressed7 == 1) {
+          RGB.state = 1;
+          if (!radio.write( &RGB, sizeof(RGB) )){
+            Serial.println(F("failed"));
+          }
+      
+          readPic("pic1.bmp");
+          pressed7 = 0;
+        }
+      }
+      //*********************************
+    
+      //*********Print Picture 2*********
+      if (buttonState6 == LOW){
+        pressed6 = 1;
+      }
+      else if (buttonState6 == HIGH){
+        if (pressed6 == 1) {
+          RGB.state = 1;
+          if (!radio.write( &RGB, sizeof(RGB) )){
+            Serial.println(F("failed"));
+          }
+      
+          readPic("pic2.bmp");
+          pressed6 = 0;
+        }
+      }
+      //*********************************
+    
+      //*********Print Picture 3*********
+      if (buttonState5 == LOW){
+        pressed5 = 1;
+      }
+      else if (buttonState5 == HIGH){
+        if (pressed5 == 1) {
+          RGB.state = 1;
+          if (!radio.write( &RGB, sizeof(RGB) )){
+            Serial.println(F("failed"));
+          }
+      
+          readPic("pic3.bmp");
+          pressed5 = 0;
+        }
+      }
+      //*********************************
+
+      //*********Print Picture 4*********
+      if (buttonState4 == LOW){
+        pressed4 = 1;
+      }
+      else if (buttonState4 == HIGH){
+        if (pressed4 == 1) {
+          RGB.state = 1;
+          if (!radio.write( &RGB, sizeof(RGB) )){
+            Serial.println(F("failed"));
+          }
+      
+          readPic("pic4.bmp");
+          pressed4 = 0;
+        }
+      } 
+      //*********************************
+    }
+
+When designing the button press algorithm, we knew we would have to find a way to send a signal to the receiving end to tell the microcontroller that a button has been pressed and it is time to print. We did this by creating a RGB.state function and adding it to the struct of RGB values. How this works is when a button is pressed, the RGB.state is set to one and sent to the receiving end. At the end of the picture printing process, the RGB state is set back to 0 and the TFT display keeps the picture displayed on the screen until a new button is pressed. This method works very well and gives the ability to print multiple photos to the screen.
+
+Picture Decomposing Algorithm:
+
+    void readPic(String picName){
+  
+      delay(200);
+      myPic = SD.open(picName);
+
+      for(int x = 0; x < 14; x++){
+        myPic.read();
+      }    
+  
+      DIBSize = myPic.read();
+
+      for(int j = 0; j < (DIBSize-1); j++ ){
+        myPic.read();
+      }
+  
+      count = 0;
+  
+      while (count != 76800){
+        RGB.R = myPic.read();
+        RGB.G = myPic.read();
+        RGB.B = myPic.read();
+        count++;
+        if (!radio.write( &RGB, sizeof(RGB) )){
+          Serial.println(F("failed"));
+        }
+      }
+      myPic.close();
+    
+      RGB.B = 0;
+      RGB.R = 0;
+      RGB.G = 0;
+      RGB.state = 0;
+      if (!radio.write( &startPrint, sizeof(unsigned long) )){
+        Serial.println(F("failed"));
+      }
+    }
+
+WILSON EXPLAINS THIS
+
 Final Algorithm to Print to Screen:
 
     void loop() {     
