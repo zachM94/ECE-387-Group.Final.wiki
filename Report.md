@@ -15,14 +15,14 @@ The motivation for this project is to provide a way to transmit video data wirel
 Total Costs: ~$86.44  
 # Procedure
 RF24 Transceiver 
-Arduino MEGA pin assignment:
+Arduino MEGA pin assignment:  
 CE -> D7   
 CSN -> D8   
 SCK -> ICSP  
 MOSI -> ICSP  
 MISO -> ICSP  
 IRQ -> Unconnected   
-Arduino UNO pin assignment:
+Arduino UNO pin assignment:  
 CE -> D8  
 CSN -> D9   
 SCK -> ICSP   
@@ -44,7 +44,7 @@ GND -> GND
 
 
 # Background
-BMP files are organized into at least three sections. 
+BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array.
 
 # Code Explanation
 
