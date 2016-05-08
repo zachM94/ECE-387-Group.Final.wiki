@@ -1,4 +1,3 @@
-# ECE 387 Group Project
 ## Brandon's Page
 ### Contribution
-Wilson and I worked with the nRF24 for our midterm projects, which ended up being an integral part of the group project.
+Wilson and I worked with the nRF24 for our midterm projects, which ended up being an integral part of the group project. We used them to transmit and receive RGB values to transfer an image from the SD card reader to the LCD screen. We opted to transmit RGB values one pixel at a time, because the transceiver modules could not send over data for entire images at a time.
