@@ -48,23 +48,23 @@ Receiver Diagram (Without TFT Display):
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Untitled Sketch 4_bb.png)  
 Due to the TFT display, presenting a diagram with all those wires would look very chaotic. Due to this, it is a better option to follow this pin setup:
 
-LED_A - 5v  
-VCC - 5v  
-RD - 3.3v  
-GND - GND  
-DB0-DB7 - D37-D30  
-DB8-DB15 - D22-D29  
-RS - D38  
-WR - D39  
-CS - D40  
-REST - D41  
+LED_A -> 5v  
+VCC -> 5v  
+RD -> 3.3v  
+GND -> GND  
+DB0-DB7 -> D37-D30  
+DB8-DB15 -> D22-D29  
+RS -> D38  
+WR -> D39  
+CS -> D40  
+REST -> D41  
 
 Then if you want to implement the SD card readed on the display:
 
-SD_CS - D53  
-SD_DIN - D51  
-SD_CLK - D52  
-SD_D0 - D50  
+SD_CS -> D53  
+SD_DIN -> D51  
+SD_CLK -> D52  
+SD_D0 -> D50  
 
 
 
