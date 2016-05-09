@@ -1,5 +1,8 @@
 ## WIRELESS PHOTO DRIVER
-
+--Zachary McQuigg
+--Wilson Guo
+--Casey Knox
+--Brandon Sidle
 1. [Introduction](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#introduction)
 2. [Background](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#background)
 3. [Equipment](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#equipment)
