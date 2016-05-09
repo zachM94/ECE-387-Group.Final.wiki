@@ -216,7 +216,7 @@ When designing the button press algorithm, we knew we would have to find a way t
       }
     }
 
-The delay in the beginning of the code i
+The delay in the beginning of the code is use to synchronize the the transmitter and receiver. Without it the pictures displayed on the receiver's side would be shifted. Next the code opens the picture file and starts reading the bitmap file header and DIB header using for loops. Information in the header files are not particular useful for this project. Once the code gets past the two loops it will encounter the pixel array data. A while is used to harvest a set of three bytes at a time. Once these three bytes are acquire it will send these three bytes to the receiver. This will repeat until all the pixel data is harvest and sent to the receiver.   
 
 **Print to Screen Algorithm:**
 
@@ -264,15 +264,16 @@ There were a lot of problems that arose during the creating of the print screen 
 # Results
 
 Picture of the Final Working Product:
-![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Completed Project.jpg)
-
-Overall, our final product does not reflect exactly what we proposed. Originally we intended to make a video driver, but due to the constraint of a slow clock speed on Arduino boards, we moved to still pictures instead of video. The system can display up to four images stored on an SD card, and they may be selected using the four push buttons. Two more buttons were wired up to allow for two more pictures to be printed if one would wish to do so. The system can easily be modified to display more images either by increasing the amount of buttons, or making next and previous image buttons.
+![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Completed Project.jpg) 
+ The system can display up to four images stored on an SD card, and they may be selected using the four push buttons. Two more buttons were wired up to allow for two more pictures to be printed if one would wish to do so. The system can easily be modified to display more images either by increasing the amount of buttons, or making next and previous image buttons.
 
 These are the Four pictures Printed to the TFT Display:
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/pictures.jpg) 
 
 The SD card reader can read any size SD card, which must be formatted in FAT32. The system can display .bmp files, which take about 51 seconds each to render. The effective distance between wireless transceivers is about 40 feet in clear conditions.
-# Resources   
+# Conclusion  
+Overall, our final product does not reflect exactly what we proposed. Originally we intended to make a video driver, but due to the constraint of a slow clock speed on Arduino boards, we moved to still pictures instead of video. However, it we look at our results from a technical perspective, we have a achieve a primitive form of a video drive. A single frame on a video is just a single picture. To bridge the gap between a picture driver and video driver mostly comes down to one thing, speed. 
 
-# Conclusion
+
+# Resources   
 [1] [BMP Info](https://en.wikipedia.org/wiki/BMP_file_format)
