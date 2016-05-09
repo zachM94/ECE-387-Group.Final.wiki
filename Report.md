@@ -16,6 +16,8 @@ BMP files are organized into at least three sections; bitmap file header, DIB he
 [1]  
  The DIB header shares a similar purpose with the bitmap file header except in more detail. Listed below is all the information contained in the DIB header.     
 [[DIB_header.png]]  
+[1] 
+After these two headers, what follows is the pixel array data. Typically the pixel array data is read in sets of three bytes. Each byte corresponds to an R, G and B value.   
 
 # Equipment
 * 1x [Arduino Uno](http://www.amazon.com/IEIK-Board-ATmega328P-Cable-Arduino/dp/B00P2FX9WY/ref=sr_1_5?s=electronics&ie=UTF8&qid=1462658554&sr=1-5&keywords=arduino+uno) - $9.99  
@@ -212,7 +214,7 @@ When designing the button press algorithm, we knew we would have to find a way t
       }
     }
 
-WILSON EXPLAINS THIS
+The delay in the beginning of the code i
 
 **Print to Screen Algorithm:**
 
