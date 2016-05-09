@@ -4,7 +4,9 @@
 4. [Procedure](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#procedure)
 5. [Code Explanation](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#code-explanation)
 6. [Results](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#results)
-7. [Resources](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#resources)
+7. [Conclusion](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#conclusion)
+8. [Resources](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#resources)
+
 
 
 # Introduction  
@@ -270,5 +272,7 @@ These are the Four pictures Printed to the TFT Display:
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/pictures.jpg) 
 
 The SD card reader can read any size SD card, which must be formatted in FAT32. The system can display .bmp files, which take about 51 seconds each to render. The effective distance between wireless transceivers is about 40 feet in clear conditions.
-# Resources
+# Resources   
+
+# Conclusion
 [1] [BMP Info](https://en.wikipedia.org/wiki/BMP_file_format)
