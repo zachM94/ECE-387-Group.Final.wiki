@@ -18,7 +18,7 @@ BMP files are organized into at least three sections; bitmap file header, DIB he
 [1]  
  The DIB header shares a similar purpose with the bitmap file header except in more detail. Listed below is all the information contained in the DIB header.     
 [[DIB_header.png]]  
-[1] 
+[2]  
 After these two headers, what follows is the pixel array data. Typically the pixel array data is read in sets of three bytes. Each byte corresponds to an R, G and B value.   
 
 # Equipment
