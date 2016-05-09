@@ -1,3 +1,5 @@
+## WIRELESS PHOTO DRIVER
+
 1. [Introduction](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#introduction)
 2. [Background](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#background)
 3. [Equipment](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#equipment)
@@ -10,7 +12,7 @@
 
 
 # Introduction  
-The motivation for this project is to provide a way to transmit video data wirelessly with a embedded system. The goal is to eliminate the need for a VGA cord which is chunky, and takes up a nice amount of space. So on a smaller scale, we wanted to display video, and images on a LCD screen the way a VGA cord would for a monitor. To do this, two micro-controllers (uC) are used. One end acting as the transmitter, and the other as a receiver. Both of these uC are interfaced with RF24 transceivers, that send values from one to the other. The transmitter holds the video data from SD card attached via SD card reader module, and the receiver will display the video through the LCD touch screen module. Though our original goal was to display video on the LCD; due to hardware constraints (ex. Arduino clock speed) we had to switch from sending video data, to picture data.
+The motivation for this project is to provide a way to transmit video data wirelessly with an embedded system. The goal is to eliminate the need for a VGA cord which is chunky, and takes up a nice amount of space. So on a smaller scale, we wanted to wirelessly display video and images on a LCD screen the way a VGA cord would for a monitor. To do this, two micro-controllers are used: An Arduino Uno, and an Arduino Mega. One end acts as the transmitter, and the other as a receiver. Both of these microcontrollers are interfaced with RF24 transceivers that send values from one to the other. The transmitter takes video data saved to a SD card and sends it to the receiver, which will then display the video through the TFT LCD touch screen module. Though our original goal was to display video on the LCD; due to hardware constraints (ex. Arduino clock speed) we had to switch from sending video data, to picture data.
 
 # Background
 BMP files are organized into at least three sections; bitmap file header, DIB header, and pixel array. The bitmap filer header provides general information about the image file, such as size and address location of pixel array. This section is typically 14 bytes long. Listed below is all the information contained in the bitmap filer header. 
@@ -283,9 +285,9 @@ Picture of the Final Working Product:
 These are the Four pictures Printed to the TFT Display:
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/pictures.jpg) 
 
-The SD card reader can read any size SD card, which must be formatted in FAT32. The system can display .bmp files, which take about 51 seconds each to render. The effective distance between wireless transceivers is about 40 feet in clear conditions.
+The SD card reader can read any size SD card, which must be formatted in FAT32. The system can display .bmp files, which take about 50 seconds each to render. The effective distance between wireless transceivers is about 40 feet in clear conditions, so the transmitter and receiver would not have a problem being placed in separate rooms.
 # Conclusion  
-Overall, our final product does not reflect exactly what we proposed. Originally we intended to make a wireless video driver, but due to the constraint of a slow clock speed on Arduino boards, we moved to still pictures instead of video. However, if we look at our results from a technical perspective, we have a achieved a primitive form of a video driver. A single frame on a video is just a single picture. To bridge the gap between a picture driver and video driver it mostly comes down to one thing, speed. To achieve our original goal, we should proceed by moving to a much faster micro-controller. Then, we have to convert the libraries and drivers that we are currently using to work with the new micro-controller if none are available. Next, we can start looking into the data structure of a video file. By integrating these together we can create a wireless video driver.   
+Overall, our final product does not reflect exactly what we proposed. Originally we intended to make a wireless video driver, but due to the constraint of a slow clock speed on Arduino boards, we moved to still pictures instead of video. However, if we look at our results from a technical perspective, we have achieved a primitive form of a video driver. A single frame on a video is just a single picture. To bridge the gap between a picture driver and video driver it mostly comes down to one thing, speed. To achieve our original goal, we should proceed by moving to a much faster micro-controller. Then, we have to convert the libraries and drivers that we are currently using to work with the new micro-controller if none are available. Next, we can start looking into the data structure of a video file. By integrating these together we can create a wireless video driver.   
 
 # Resources   
 "Arduino Driver for NRF24L01 2.4GHz Wireless Transceiver." Github.com. Web. 25 Feb. 2016  
