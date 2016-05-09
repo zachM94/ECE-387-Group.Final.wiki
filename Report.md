@@ -1,16 +1,18 @@
 ## WIRELESS PHOTO DRIVER
---Zachary McQuigg
---Wilson Guo
---Casey Knox
---Brandon Sidle
-1. [Introduction](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#introduction)
-2. [Background](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#background)
-3. [Equipment](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#equipment)
-4. [Procedure](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#procedure)
-5. [Code Explanation](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#code-explanation)
-6. [Results](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#results)
-7. [Conclusion](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#conclusion)
-8. [Resources](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#resources)
+--Zachary McQuigg  
+--Wilson Guo  
+--Casey Knox  
+--Brandon Sidle  
+
+
+1. [Introduction](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#introduction)  
+2. [Background](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#background)  
+3. [Equipment](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#equipment)  
+4. [Procedure](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#procedure)  
+5. [Code Explanation](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#code-explanation)  
+6. [Results](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#results)  
+7. [Conclusion](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#conclusion)  
+8. [Resources](https://github.com/zachM94/ECE-387-Group.Final/wiki/Report#resources)  
 
 
 
