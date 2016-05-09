@@ -39,35 +39,39 @@ There was a lot of wiring the went into this project, which is why were had to u
 **RF24 Transceiver Pin Assignments:**
 
 **Arduino MEGA:**  
+```
 CE -> D7   
 CSN -> D8   
 SCK -> ICSP 3  
 MOSI -> ICSP 4   
 MISO -> ICSP 1   
 IRQ -> Unconnected     
-
+```
 **Arduino UNO:**    
+```
 CE -> D8   
 CSN -> D9    
 SCK -> ICSP 3    
 MOSI -> ICSP 4   
 MISO -> ICSP 1  
 IRQ -> Unconnected   
+```
 
 [[ICSP_header.png]]  
 
 
 **SD Card Module Pin Assignments:**
-
+```
 5V -> 5V  
 CS -> D10  
 MOSI -> D11  
 SCK -> D13  
 MISO ->D12  
 GND -> GND   
+```
 
-TFT Display Pin Assignments For Arduino Mega:
-
+**TFT Display Pin Assignments For Arduino Mega:**
+```
 LED_A -> 5v  
 VCC -> 5v  
 RD -> 3.3v  
@@ -78,26 +82,30 @@ RS -> D38
 WR -> D39  
 CS -> D40  
 REST -> D41  
-
-Then if you want to implement the SD card reader on the display:
-
+```
+**Then if you want to implement the SD card reader on the display:**
+```
 SD_CS -> D53  
 SD_DIN -> D51  
 SD_CLK -> D52  
 SD_D0 -> D50  
+```
+**Transmitter Diagram:**  
+[[Transmitter_fritz.png]]  
 
-Transmitter Diagram
-[[Transmitter_fritz.png]]
+**Receiver Diagram (Without TFT Display):**
 
-Receiver Diagram (Without TFT Display):
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Untitled Sketch 4_bb.png)  
-Due to the TFT display, presenting a diagram with all those wires would look very chaotic. Due to this, it is a better option to follow the pin assignments that were listed above.
+
+Due to the TFT display having so many pins, presenting a diagram with all those wires would look very chaotic. Due to this, it is a better option to follow the pin assignments that were listed above.
  
-  
+**Photo of the Completed Receiver:**  
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Receiver.jpg)  
+
+
+**Photo of the Completed Transmitter:**  
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Transmitter.jpg)  
  
-
 # Code Explanation
 
 **Button Press Algorithm:**
