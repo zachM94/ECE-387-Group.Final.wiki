@@ -34,6 +34,8 @@ After these two headers, what follows is the pixel array data. Typically the pix
 
 Total Costs: ~$86.44  
 # Procedure
+There was a lot of wiring the went into this project, which is why were had to use an Arduino Mega on the receiving end. However, most of the wiring was pretty straight forward, with help from various online resources. In this section of the report we provide pin assignments and diagrams of the various components of this project.
+
 **RF24 Transceiver Pin Assignments:**
 
 **Arduino MEGA:**  
@@ -54,9 +56,9 @@ IRQ -> Unconnected
 
 [[ICSP_header.png]]  
 
-SD Card Module  
-GND -> GND  
-3.3V -> 3.3V  
+
+**SD Card Module Pin Assignments:**
+
 5V -> 5V  
 CS -> D10  
 MOSI -> D11  
@@ -64,9 +66,7 @@ SCK -> D13
 MISO ->D12  
 GND -> GND   
 
-Receiver Diagram (Without TFT Display):
-![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Untitled Sketch 4_bb.png)  
-Due to the TFT display, presenting a diagram with all those wires would look very chaotic. Due to this, it is a better option to follow this pin setup:
+TFT Display Pin Assignments For Arduino Mega:
 
 LED_A -> 5v  
 VCC -> 5v  
@@ -79,15 +79,17 @@ WR -> D39
 CS -> D40  
 REST -> D41  
 
-Then if you want to implement the SD card readed on the display:
+Then if you want to implement the SD card reader on the display:
 
 SD_CS -> D53  
 SD_DIN -> D51  
 SD_CLK -> D52  
 SD_D0 -> D50  
 
-
-
+Receiver Diagram (Without TFT Display):
+![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Untitled Sketch 4_bb.png)  
+Due to the TFT display, presenting a diagram with all those wires would look very chaotic. Due to this, it is a better option to follow the pin assignments that were listed above.
+ 
   
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Receiver.jpg)  
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Transmitter.jpg)  
