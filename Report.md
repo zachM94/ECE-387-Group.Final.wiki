@@ -288,4 +288,14 @@ The SD card reader can read any size SD card, which must be formatted in FAT32. 
 Overall, our final product does not reflect exactly what we proposed. Originally we intended to make a wireless video driver, but due to the constraint of a slow clock speed on Arduino boards, we moved to still pictures instead of video. However, if we look at our results from a technical perspective, we have a achieved a primitive form of a video driver. A single frame on a video is just a single picture. To bridge the gap between a picture driver and video driver it mostly comes down to one thing, speed. To achieve our original goal, we should proceed by moving to a much faster micro-controller. Then, we have to convert the libraries and drivers that we are currently using to work with the new micro-controller if none are available. Next, we can start looking into the data structure of a video file. By integrating these together we can create a wireless video driver.   
 
 # Resources   
-[1] [BMP Info](https://en.wikipedia.org/wiki/BMP_file_format)
+"Arduino Driver for NRF24L01 2.4GHz Wireless Transceiver." Github.com. Web. 25 Feb. 2016  
+<https://github.com/maniacbug/RF24>.
+
+"Arduino SD Card Example." _Getmicros.net_. Web. 28 Feb. 2016.  
+<http://www.getmicros.net/arduino-sd-card-example.php>
+
+"BMP File Format." Wikipedia.org. Web. 10 Apr. 2016.  
+<https://en.wikipedia.org/wiki/BMP_file_format>.
+
+"Library: UTFT." Rinkydinkelectronics.com. Web. 6 Apr. 2016.  
+<http://www.rinkydinkelectronics.com/library.php?id=51>.
