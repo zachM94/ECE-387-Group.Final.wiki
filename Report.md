@@ -86,6 +86,9 @@ SD_DIN -> D51
 SD_CLK -> D52  
 SD_D0 -> D50  
 
+Transmitter Diagram
+[[Transmitter_fritz.png]]
+
 Receiver Diagram (Without TFT Display):
 ![](https://raw.githubusercontent.com/wiki/zachM94/ECE-387-Group.Final/Untitled Sketch 4_bb.png)  
 Due to the TFT display, presenting a diagram with all those wires would look very chaotic. Due to this, it is a better option to follow the pin assignments that were listed above.
